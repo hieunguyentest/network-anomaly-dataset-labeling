@@ -1,0 +1,8 @@
+file,label,start_time,end_time,src_ip,dst_ip,notes
+normal_01.pcap,normal,2026-12-08 14:00:00,2026-12-08 14:20:00,192.168.50.10,192.168.50.20,curl+ssh+ping mixed
+portscan_02.pcap,port_scan,2026-12-11 13:03:08,2026-12-11 13:03:20,192.168.50.10,192.168.50.20,nmap -sS -p 1-1000; 4012 packets
+portscan_01.pcap,port_scan,2026-12-11 13:03:52,2026-12-11 13:04:56,192.168.50.10,192.168.50.20,nmap -sS -T4 -p- full port scan; 135183 packets
+sshbrute_01.pcap,ssh_bruteforce,2026-12-11 13:16:20,2026-12-11 13:16:41,192.168.50.10,192.168.50.20,hydra -l hieu -P wordlist -t 4; 19 attempts; 0 valid; 167 packets
+sshbrute_134945.pcap,ssh_bruteforce,2026-12-11 13:49:54,2026-12-11 13:50:08,192.168.50.10,192.168.50.20,hydra -l hieu -P wordlist -t 8; 19 attempts; 0 valid; 256 packets
+flood_141430.pcap,flood,2026-12-11 14:14:39,2026-12-11 14:15:01,192.168.50.10,192.168.50.20,hping3 SYN flood port 80 20s; 604812 packets (UTC)
+flood_141654.pcap,flood,2026-12-11 14:17:00,2026-12-11 14:17:20,192.168.50.10,192.168.50.20,hping3 ICMP flood 20s; 112228 packets (UTC)
